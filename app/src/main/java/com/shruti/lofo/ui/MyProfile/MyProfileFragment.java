@@ -1,4 +1,4 @@
-package com.shruti.lofo.ui.MyProfile;
+package com.finder.lofo.ui.MyProfile;
 
 import static android.content.Context.MODE_PRIVATE;
 
@@ -11,7 +11,7 @@ import android.widget.TextView;
 
 import androidx.fragment.app.Fragment;
 
-import com.shruti.lofo.R;
+import com.finder.lofo.R;
 
 public class MyProfileFragment extends Fragment {
     TextView profileName, profileEmail, profilePhone, titleName;

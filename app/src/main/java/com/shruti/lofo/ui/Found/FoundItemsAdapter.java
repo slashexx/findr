@@ -1,4 +1,4 @@
-package com.shruti.lofo.ui.Found;
+package com.finder.lofo.ui.Found;
 
 import android.content.Context;
 import com.bumptech.glide.Glide;
@@ -14,7 +14,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
-import com.shruti.lofo.R;
+import com.finder.lofo.R;
 
 import java.util.List;
 

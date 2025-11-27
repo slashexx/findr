@@ -1,4 +1,4 @@
-package com.shruti.lofo.ui.Help;
+package com.finder.lofo.ui.Help;
 
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;

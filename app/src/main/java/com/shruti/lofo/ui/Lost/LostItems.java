@@ -1,4 +1,4 @@
-package com.shruti.lofo.ui.Lost;
+package com.finder.lofo.ui.Lost;
 
 public class LostItems {
     private String itemName;

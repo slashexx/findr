@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace 'com.shruti.lofo'
+    namespace 'com.finder.lofo'
     compileSdk 34
 
     defaultConfig {

@@ -1,4 +1,4 @@
-package com.shruti.lofo.ui.Lost;
+package com.finder.lofo.ui.Lost;
 
 import static android.app.Activity.RESULT_OK;
 import static android.content.Context.MODE_PRIVATE;
@@ -30,9 +30,9 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.DialogFragment;
 
-import com.shruti.lofo.LocalStore;
-import com.shruti.lofo.R;
-import com.shruti.lofo.Utility;
+import com.finder.lofo.LocalStore;
+import com.finder.lofo.R;
+import com.finder.lofo.Utility;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -166,7 +166,7 @@ public class LostItemsFragment extends DialogFragment {
 
             if (imageUri == null) {
                 // Set the default image URI to the default image in the layout file
-                imageUri = Uri.parse("android.resource://com.shruti.lofo/drawable/sample_img");
+                imageUri = Uri.parse("android.resource://com.finder.lofo/drawable/sample_img");
             }
 
             LostItems lostItem = new LostItems();

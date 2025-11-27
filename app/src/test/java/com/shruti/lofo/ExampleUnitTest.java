@@ -1,4 +1,4 @@
-package com.shruti.lofo;
+package com.finder.lofo;
 
 import org.junit.Test;
 
