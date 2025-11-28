@@ -7,24 +7,24 @@
 
     <fragment
         android:id="@+id/navigation_dashboard"
-        android:name="com.shruti.lofo.ui.DashBoard.DashBoardFragment"
+        android:name="com.findr.app.ui.DashBoard.DashBoardFragment"
         android:label="@string/app_name"
         tools:layout="@layout/fragment_dashboard" />
     <fragment
         android:id="@+id/navigation_found"
-        android:name="com.shruti.lofo.ui.Found.FoundFragment"
+        android:name="com.findr.app.ui.Found.FoundFragment"
         android:label="@string/app_name"
         tools:layout="@layout/fragment_found" />
 
     <fragment
         android:id="@+id/navigation_lost"
-        android:name="com.shruti.lofo.ui.Lost.LostFragment"
+        android:name="com.findr.app.ui.Lost.LostFragment"
         android:label="@string/app_name"
         tools:layout="@layout/fragment_lost" />
 
     <fragment
         android:id="@+id/navigation_help"
-        android:name="com.shruti.lofo.ui.Help.HelpFragment"
+        android:name="com.findr.app.ui.Help.HelpFragment"
         android:label="@string/app_name"
         tools:layout="@layout/fragment_help" />
 </navigation>

@@ -1,4 +1,4 @@
-package com.shruti.lofo;
+package com.findr.app;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.shruti.lofo", appContext.getPackageName());
+        assertEquals("com.findr.app", appContext.getPackageName());
     }
 }
